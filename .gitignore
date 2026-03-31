@@ -1,0 +1,55 @@
+## Visual Studio .gitignore
+
+# 1. Visual Studio cache/options directory
+.vs/
+**/[Bb]rowse.VC.db
+**/[Bb]rowse.VC.opendb
+
+# 2. Intermediate build results (Always Ignore)
+ipch/
+**/ipch/
+*.ipch
+[Dd]ebug/
+**/[Dd]ebug/
+
+# 3. Global ignore for specific large/temporary extensions
+*.pch
+*.pdb
+*.ilk
+*.aps
+*.ncb
+*.tlog
+*.idb
+*.exp
+*.lib
+*.map
+*.res
+*.obj
+*.opt
+*.orig
+*.tmp
+*.bak
+*.old
+*.sdf
+*.opensdf
+*.suo
+*.user
+
+# 4. Project-level Release Folders (Intermediate Dir)
+# Ignore these to keep source clean
+**/[Rr]elease/
+
+# 5. Selective Allow for Execution (OutDir)
+# Allow only .exe and .dll files globally
+!**/*.exe
+!**/*.dll
+# Except for those in Debug or ipch folders
+**/[Dd]ebug/**/*.exe
+**/[Dd]ebug/**/*.dll
+**/ipch/**/*.exe
+**/ipch/**/*.dll
+
+# 6. Others
+thumbs.db
+ehthumbs.db
+Desktop.ini
